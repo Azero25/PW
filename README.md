@@ -2,8 +2,8 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://steamcommunity.com/sharedfiles/filedetails/?l=indonesian&id=694690101">
-    <img alt="Bochi" src="https://steamcommunity.com/sharedfiles/filedetails/?l=indonesian&id=694690101" title="Bochi" width="50%" loading="lazy"/>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/bochi.gif">
+    <img alt="Bochi" src="./assets/bochi.gif" title="Bochi" width="50%" loading="lazy"/>
   </picture>
 </div>
 
