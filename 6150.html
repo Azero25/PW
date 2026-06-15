@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Challenge_6150</title>
+</head>
+<body>
+    <h2>Apa yang bisa dilakukan Javascript?</h2>
+    <p>Javascript dapat mengubah value dari HTML atribut</p>
+    <p>Di kasus ini, Javascript mengubah value source atribut dari gambar</p>
+    
+    <!-- Nyalain lampu -->
+    <button type="button" onclick="document.getElementById('myImage').src='./assets/pic_bulbon.gif'">Nyalain</button>
+    
+    <img id="myImage" src="./assets/pic_bulboff.gif" alt="Lamp" style="width:100px;">
+
+    <!-- Matiin lampu -->
+    <button type="button" onclick="document.getElementById('myImage').src='./assets/pic_bulboff.gif'">Matiin</button>
+</body>
+</html>
